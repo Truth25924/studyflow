@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "379307922562",
+    "project_id": "flutter-ai-playground-22049",
+    "storage_bucket": "flutter-ai-playground-22049.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:379307922562:android:9c2c028b08d700179cd09b",
+        "android_client_info": {
+          "package_name": "com.example.studyflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWuuwgTWWyap0_vr0PozcbvmbhLUFqbOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
